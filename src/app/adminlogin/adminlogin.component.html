@@ -1,0 +1,16 @@
+<div class="row justify-content-center">
+    <h1 class="text-center display-4">Admin Login</h1>
+    <form class="col-sm-6" (ngSubmit)="submitdata()">
+        <div class="mb-3">
+            <label for="emailid" class="form-label">Email Id</label>
+            <input [(ngModel)]="adm.emailid" type="email" class="form-control" name="emailid" id="emailid">
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input [(ngModel)]="adm.password" type="password" class="form-control" name="password" id="password">
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+        <br><br>
+    </form>
+</div>
+

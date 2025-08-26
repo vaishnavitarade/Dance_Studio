@@ -1,0 +1,23 @@
+<h1 class="text-center display-5">Bookings</h1>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Booking Id</th>
+            <th>Emailid</th>
+            <th>Course Name</th>
+            <th>College Name</th>
+            <th>Qualification</th>
+            <th>Batch Type</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let b of barr">
+            <td>{{b.bookid}}</td>
+            <td>{{b.emailid}}</td>
+            <td>{{b.coursename}}</td>
+            <td>{{b.collegename}}</td>
+            <td>{{b.qualification}}</td>
+            <td>{{b.batchtype}}</td>
+        </tr>
+    </tbody>
+</table>

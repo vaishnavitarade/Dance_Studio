@@ -1,0 +1,67 @@
+<h1 class="text-center display-4">Register Here</h1>
+<div class="row justify-content-center">
+<form #regForm="ngForm"(ngSubmit)="submitdata()">
+    <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" name="name" #name="ngModel" aria-describedby="name" [(ngModel)]="reg.name" required pattern="[a-zA-Z]+">
+        <div *ngIf="!name.valid" style="color: red;">
+          <div *ngIf="name.errors?.['required']">
+          Name can not be blank
+          </div>
+          <div *ngIf="name.errors?.['pattern']">
+          Name can contain only alphabets
+          </div>
+    </div>
+    </div>
+  <div class="mb-3">
+    <label for="address" class="form-label">Address</label>
+    <input type="text" class="form-control" id="address" #address="ngModel" name="address" [(ngModel)]="reg.address" required>
+    <div *ngIf="!address.valid" style="color: red;">
+          <div *ngIf="address.errors?.['required']">
+          Address can not be blank  
+          </div>
+    </div>
+  </div>
+  <div class="mb-3">
+    <label for="city" class="form-label">City</label>
+    <input type="text" class="form-control" id="city" name="city" #city="ngModel" [(ngModel)]="reg.city" required>
+    <div *ngIf="!city.valid" style="color: red;">
+          <div *ngIf="city.errors?.['required']">
+          City can not be blank
+          </div>
+    </div>
+  </div>
+  <div class="mb-3">
+    <label for="contact" class="form-label">Contact</label>
+    <input type="tel" class="form-control" id="contact" name="contact" #contact="ngModel" [(ngModel)]="reg.contact" required pattern="[6-9][0-9]{9}">
+    <div *ngIf="!contact.valid" style="color: red;">
+          <div *ngIf="contact.errors?.['required']">
+          Contact can not be blank
+          </div>
+          <div *ngIf="contact.errors?.['pattern']">
+          Contact must containt 10 digits
+          </div>
+          </div>
+  </div>
+  <div class="mb-3">
+        <label for="emailid" class="form-label">Email address</label>
+        <input type="email" #emailid="ngModel" class="form-control" id="emailid" name="emailid" aria-describedby="address" [(ngModel)]="reg.emailid" required>
+        <div *ngIf="!emailid.valid" style="color: red;">
+          <div *ngIf="emailid.errors?.['required']">
+          Email can not be blank
+          </div>
+  
+  </div>
+  <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" class="form-control" id="password" name="password" #password="ngModel" [(ngModel)]="reg.password" required>
+        <div *ngIf="!password.valid" style="color: red;">
+          <div *ngIf="password.errors?.['required']">
+          Password can not be blank
+          </div>
+        </div>
+  </div>
+  <button type="submit" class="btn btn-primary" [disabled]="!regForm.valid" >Submit</button>  
+<br>
+</div>
+

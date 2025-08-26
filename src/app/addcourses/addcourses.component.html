@@ -1,0 +1,32 @@
+<h1 class="text-center display-4">Add Course Here</h1><br>
+<div class="row justify-content-center">
+<form class="col-sm-9" (ngSubmit)="submitdata()">
+    <div class="mb-3">
+        <label for="college name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="Name" name="coursename" aria-describedby="emailHelp" [(ngModel)]="cou.name">
+    </div>
+  <div class="mb-3">
+    <label for="qualification" class="form-label">Duration</label>
+    <input type="text" class="form-control" id="duration" name="duration" [(ngModel)]="cou.duration">
+  </div>
+  <div class="mb-3">
+    <label for="batch type" class="form-label">Content</label>
+    <textarea class="form-control" id="schedule" name="schedule" [(ngModel)]="cou.schedule">
+    </textarea>
+  </div>
+   <div class="mb-3">
+    <label for="qualification" class="form-label">Image Path</label>
+    <input type="text" class="form-control" id="duration" name="imagepath" [(ngModel)]="cou.imagepath">
+  </div>
+   <div class="mb-3">
+    <label for="qualification" class="form-label">Fees</label>
+    <input type="text" class="form-control" id="duration" name="fees" [(ngModel)]="cou.fees">
+  </div>
+   <div class="mb-3">
+    <label for="qualification" class="form-label">Seats</label>
+    <input type="text" class="form-control" id="duration" name="Seats" [(ngModel)]="cou.seats">
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button> 
+  <br>
+</form>
+</div>

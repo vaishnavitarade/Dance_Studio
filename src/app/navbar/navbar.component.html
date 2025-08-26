@@ -1,0 +1,22 @@
+<nav class="navbar bg-body-tertiary bg-warning">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">Admission System</a>
+    
+    
+     <form *ngIf="usertype=='admin'" class="d-flex" role="search">
+       <a class="nav-link" aria-current="page" routerLink="/">Home</a>
+        <a class="nav-link" routerLink="/addcourse">Add Courses</a>
+        <a class="nav-link" routerLink="/viewbooking">View Booking</a>
+        <a class="nav-link" (click)="alogout()">Logout</a>
+    </form>
+    <form *ngIf="usertype=='guest'" class="d-flex" role="search">
+      <a class="btn btn-outline-success" routerLink="/courses">Explore Courses</a>
+      <a class="btn btn-outline-success" routerLink="/alogin">Admin Login</a>
+      <a class="btn btn-outline-success" routerLink="/slogin">Student Login</a>
+    </form>
+    <form *ngIf="usertype=='student'" class="d-flex" role="search">
+      <a class="btn btn-outline-success" routerLink="/courses">Explore Courses</a>
+      <a class="btn btn-outline-success" (click)="logout()">Logout</a>
+    </form>
+  </div>
+</nav>

@@ -1,0 +1,26 @@
+<h1 class="text-center display-4">Book Your Seat Now!</h1><br>
+<div class="row justify-content-center">
+  <form class="col-sm-9" (ngSubmit)="submitdata()">
+    <h2 class="btn btn-danger">Seats Remaining: {{st}}</h2>
+    <div class="mb-3">
+        <label for="college name" class="form-label">college Name</label>
+        <input type="text" class="form-control" id="Name" name="collage name" aria-describedby="emailHelp" [(ngModel)]="book.collegename">
+    </div>
+  <div class="mb-3">
+    <label for="qualification" class="form-label">Qualification</label>
+    <input type="text" class="form-control" id="qualification" name="qualification" [(ngModel)]="book.qualification">
+  </div>
+  <div class="mb-3">
+    <label for="batch type" class="form-label">Batch Type</label>
+    <select class="form-control" id="batchtype" name="batch type" [(ngModel)]="book.batchtype">
+        <option>--select Batch Type--</option>
+        <option>Daily</option>
+        <option>Weekend</option>
+    </select>
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>  
+  <br>
+</form>
+</div>
+
+
